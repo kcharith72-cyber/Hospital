@@ -220,7 +220,7 @@ record Appointment(
         Priority priority
 ) { }
 
-// Renamed public class from HospitalApp to Hospital
+//  public class  Hospital
 public class Hospital { 
 
     public static void changePrimitive(int value) {
